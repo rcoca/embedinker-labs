@@ -11,8 +11,8 @@ tags:
 showToc: false
 cover:
   image: /images/grass_park_backpack.jpg
-  alt: Behold: My Black Den
-  caption: Behold: My Black Den
+  alt: Behold. My Black Den
+  caption: Behold, My Black Den
   relative: false
 ---
 
