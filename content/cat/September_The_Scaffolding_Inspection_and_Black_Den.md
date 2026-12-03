@@ -1,7 +1,7 @@
 
 ---
 title: September — The Scaffolding Inspection & The Black Den
-date: 2026-19-28T10:00:00+02:00
+date: 2026-09-28T10:00:00+02:00
 draft: false
 summary: Walks in the park and laying on grass
 tags:
