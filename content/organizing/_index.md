@@ -1,6 +1,7 @@
 ---
 title: "Layered Systems & Organizing"
 description: "Modular productivity frameworks with built-in graceful degradation."
+sortOrder: "asc"
 ---
 
 A space dedicated to tracking personal organization as an engineering problem, focusing on modular, "Lego-like" systems designed to survive real-world chaos.
