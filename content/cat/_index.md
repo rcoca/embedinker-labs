@@ -1,6 +1,7 @@
 ---
 title: "Mia's Corner"
 description: "Logs and system audits from the perspective of the chief morale officer."
+sortOrder: "asc"
 ---
 
 > "Most human vocalizations are background noise. But when the senior developer stops, turns, and explicitly reconstitutes a problem—explaining the *how* and the *why* step-by-step—the structural alignment becomes clear. You can see it in the eyes: that distinct flash when a system configuration finally clicks." — Mia
