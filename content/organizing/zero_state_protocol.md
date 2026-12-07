@@ -1,7 +1,7 @@
 ---
-title: "The zero-state protocol: order the outside first"
+title: "The zero-state protocol: order the inside first"
 date: 2026-12-02T00:00:00+00:00
-draft: true
+draft: false
 categories:
   - Notes
   - Organizing
