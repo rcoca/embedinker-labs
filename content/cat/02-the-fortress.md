@@ -8,7 +8,7 @@ tags:
 summary: First impressions of the new flat, from a very skeptical position
 showToc: false
 cover:
-  image: /images/books_sunshine.jpg
+  image: /images/toy_kick.jpg
   alt: Mia on the AC unit, outside
   caption: Mia her favorita balcony
   relative: false
