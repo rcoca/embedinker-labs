@@ -1,6 +1,6 @@
 ---
 title: "NUTS on a Multi-Modal GARCH Posterior: Basins, Curvature Caps, and What the Chains Found"
-date: 2026-10-23T08:40:00+00:00
+date: 2026-12-10T08:40:00+00:00
 draft: false
 categories:
   - Engineering
@@ -36,7 +36,11 @@ distribution:
     status: pending
     thread_id: ""
 ---
+## Late update - some conclusions
 
+{{< pdf src="/files/paper_bayesian_garch.v3.pdf" height="800px" >}}
+
+## Original Post
 Fitting GARCH(1,1) models via NUTS on a 1,004-day market returns window isn't just about crunching likelihoods—it's navigating a brutal, multi-modal posterior landscape where standard samplers get permanently trapped.
 ![Development desktop screenshot](figure_1.png)
 

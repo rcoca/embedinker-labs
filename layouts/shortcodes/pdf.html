@@ -1,0 +1,7 @@
+<iframe
+  src="{{ .Get "src" | relURL }}"
+  width="100%"
+  height="{{ .Get "height" | default "750px" }}"
+  style="border: 1px solid var(--border); border-radius: 6px;">
+</iframe>
+<p><a href="{{ .Get "src" | relURL }}" target="_blank" rel="noopener">Open or download PDF</a></p>
