@@ -1,7 +1,7 @@
 ---
 title: "The panic line: async work and the max-tasks rule"
 date: 2026-12-28T00:00:00+00:00
-draft: true
+draft: false
 categories:
   - Notes
   - Organizing

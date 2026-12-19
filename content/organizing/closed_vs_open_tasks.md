@@ -1,7 +1,7 @@
 ---
 title: "Closed-ended tasks and open-ended ones"
 date: 2026-12-14T00:00:00+00:00
-draft: true
+draft: false
 categories:
   - Notes
   - Organizing

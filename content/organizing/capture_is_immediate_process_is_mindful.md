@@ -1,7 +1,7 @@
 ---
 title: "Capture is immediate, process is mindful"
 date: 2027-01-11T00:00:00+00:00
-draft: true
+draft: false
 categories:
   - Notes
   - Organizing
