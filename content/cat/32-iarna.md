@@ -1,5 +1,5 @@
 ---
-title: Iarna
+title: Winter
 date: 2026-01-15T10:00:00+02:00
 draft: false
 summary: Crossings, the awakening, yoga on Tuesdays, and the treaty of the left arm
